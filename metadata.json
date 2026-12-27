@@ -1,0 +1,8 @@
+{
+  "name": " Apex Line",
+  "description": "3D motorsport racing game with realistic tire physics, custom hypercars, clearcoat flake shaders, split-screen 2-player, AI bots, and live WebSocket multiplayer across four tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

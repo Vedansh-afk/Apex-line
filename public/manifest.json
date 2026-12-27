@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Apex Line",
+  "short_name": "Apex Line",
+  "description": "3D motorsport racing game with realistic tire physics, custom hypercars, split-screen, AI bots, online multiplayer, gyroscope, and mobile controls.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#090b0f",
+  "theme_color": "#090b0f",
+  "categories": ["games", "racing"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
